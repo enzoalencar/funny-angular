@@ -1,0 +1,25 @@
+article {
+	overflow: hidden;
+	height: var(--collapsedHeight);
+	mask-image: linear-gradient(
+		black,
+		black calc(100% - 1.5em),
+		rgba(black, 0) 100%
+	);
+	mask-size: 100% calc(100% + 1.5em);
+	mask-position: bottom;
+	transition: 
+		height 0.25s,
+		padding-block-end 0.25s ease;
+
+	// limits
+	border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #fff;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+:host(.expanded) article {
+	height: var(--expandedHeight);
+}
